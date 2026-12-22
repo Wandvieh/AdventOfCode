@@ -30,3 +30,5 @@ Current status:
   - [ ] Day 23
   - [ ] Day 24
   - [ ] Day 25
+- [ ] 2026
+  - [ ] Day 1
